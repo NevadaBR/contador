@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    min-height: 100vh;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f2f4f7;
+    font-family: Arial, sans-serif;
+}
+
+
+.container, #contador {
+    color: #222;
+    font-size: 50px;
+    text-align: center;
+    background-color: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+
+.hello {
+    color: #222;
+    font-size: 50px;
+    margin-bottom: 30px;
+    transition: 0.3s;
+}
+
+.segundocont {
+    margin-top: 20px;
+    text-align: center;
+    background-color: #2563eb;
+    border-radius: 20px;
+    width: 400px;
+    height: 150px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.contcliques {
+    color: #fafafad8;
+    font-size: 30px;
+    margin-top: 20px;
+    text-align: center;
+
+}
+
+#botaomenos, #botaomais, #botaomenosdez, #botaomaisdez, #zerar {
+    border: none;
+    background-color: #2563eb;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 15px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#zerar {
+    background-color: #ef4444;
+}
+
+
+#botaomenos:hover, #botaomais:hover, #botaomenosdez:hover, #botaomaisdez:hover, #zerar:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-3px);
+}
+
+
+#botaomenos:active, #botaomais:active, #botaomenosdez:active, #botaomaisdez:active, #zerar:active {
+    transform: translateY(15px);
+}
+
+#zerar:active {
+    background-color: black;
+}   
+
+#zerar:hover {
+    background-color: rgb(55, 115, 92);
+}
